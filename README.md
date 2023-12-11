@@ -1,63 +1,26 @@
-# User API web application
+# ece-devops-2023-fall
 
-It is a basic NodeJS web application exposing REST API that creates and stores user parameters in [Redis database](https://redis.io/).
+Resources for the ECE 2023 DevOps class SI-04 group 4.
 
-## Functionality
+## DevOps
 
-1. Start a web server
-2. Create a user
+The DevOps culture focus on one goal throughout the entire software delivery lifecycle (not just development and operations): the rapid implementation of stable, high-quality software, from concept to customer or user. The automation of software development, testing and deployment through Continuous Delivery (CD) is a recognized key factor for DevOps. Automation enables faster software implementation and ensures the solutions have the quality, security and stability they need.
 
-## Installation
+## Modules
 
-This application is written on NodeJS and it uses Redis database.
+- 00.prerequisites
+- 01.devops-introduction
+- 02.scm
+- 03.continuous-testing
+- 04.ci-cd
+- 05.infrustructure-as-code
+- 06.docker-containers
+- 07.container-orchestration
+- 08.storage-in-kubernetes
+- 09.cloud-native
+- 10.monitoring
 
-1. [Install NodeJS](https://nodejs.org/en/download/)
+## Contact
 
-2. [Install Redis](https://redis.io/download)
-
-3. Install application
-
-Go to the root directory of the application (where `package.json` file located) and run:
-
-```
-npm install 
-```
-
-## Usage
-
-1. Start a web server
-
-From the root directory of the project run:
-
-```
-npm start
-```
-
-It will start a web server available in your browser at http://localhost:3000.
-
-2. Create a user
-
-Send a POST (REST protocol) request using terminal:
-
-```bash
-curl --header "Content-Type: application/json" \
-  --request POST \
-  --data '{"username":"sergkudinov","firstname":"sergei","lastname":"kudinov"}' \
-  http://localhost:3000/user
-```
-
-It will output:
-
-```
-{"status":"success","msg":"OK"}
-```
-
-Another way to test your REST API is to use [Postman](https://www.postman.com/).
-
-## Testing
-
-From the root directory of the project, run:
-
-```
-npm test
-```
+- Erwan CELANIE: erwan.celanie@edu.ece.fr
+- Yohan Lascard: 
