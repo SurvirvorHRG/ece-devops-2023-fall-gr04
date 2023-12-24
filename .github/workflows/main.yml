@@ -6,7 +6,9 @@ jobs:
   runner-job:
     # You must use a Linux environment when using service containers or container jobs
     runs-on: ubuntu-latest
-
+    defaults:
+      run:
+        working-directory: ./labs/lab4
     # Service containers to run with `runner-job`
     services:
       # Label used to access the service container
@@ -30,12 +32,6 @@ jobs:
 
       # Performs a clean installation of all dependencies in the `package.json` file
       # For more information, see https://docs.npmjs.com/cli/ci.html
-      - name: Go to lab4 directory
-        run: cd labs/lab4
-        
-      - name: list files
-        run: ls
-        
       - name: Install dependencies
         run: npm ci
 
