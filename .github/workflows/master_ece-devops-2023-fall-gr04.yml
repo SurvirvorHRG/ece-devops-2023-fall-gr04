@@ -2,9 +2,6 @@
 # More GitHub Actions for Azure: https://github.com/Azure/actions
 
 name: Build and deploy Node.js app to Azure Web App - ece-devops-2023-fall-gr04
-defaults:
- run:
-  working-directory: ./userapi
   
 on:
   push:
@@ -16,6 +13,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+     run:
+      working-directory: ./userapi
 
     steps:
       - uses: actions/checkout@v4
