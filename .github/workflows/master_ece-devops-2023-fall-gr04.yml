@@ -45,7 +45,7 @@ jobs:
     needs: build
     defaults:
      run:
-      working-directory: ./userapi
+      working-directory: ./
     environment:
       name: 'Production'
       url: ${{ steps.deploy-to-webapp.outputs.webapp-url }}
