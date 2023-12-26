@@ -7,5 +7,6 @@
   - role: userapi/install
     tags: install
 
-  #- role: userapi/healthchecks
-  #  tags: check
+  - role: userapi/healthchecks
+    tags: check
+    
