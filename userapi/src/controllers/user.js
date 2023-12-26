@@ -34,5 +34,38 @@ module.exports = {
       else
         callback(new Error("User doesn't exists"), null)
     })
+  },
+  delete: (username, callback) =>{
+    if(!username)
+    return callback(new Error("Username must be provided"), null)
+    db.del(username,function(err, res){
+      if (err) return callback(err, null)
+      if (res)
+      callback(null, res)
+      else
+      callback(new Error("User doesn't exists"), null)
+    })
+  },
+  update: (username, user, callback) =>{
+    if(!username)
+    return callback(new Error("Username must be provided"), null)
+    // Create User schema
+    const userObj = {
+      firstname: user.firstname,
+      lastname: user.lastname,
+    }
+    // Check if user already exists
+    db.hgetall(username, function(err, res) {
+      if (err) return callback(err, null)
+      if (res) {
+        // Save to DB
+        db.hmset(username, userObj, (err, res) => {
+          if (err) return callback(err, null)
+          callback(null, res) // Return callback
+        })
+      } else {
+        callback(new Error("User doesn't exist"), null)
+      }
+    })
   }
 }

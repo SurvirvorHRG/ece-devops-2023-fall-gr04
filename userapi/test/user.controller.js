@@ -85,4 +85,74 @@ describe('User', () => {
     })
   
   })
+
+  describe('Delete', ()=> {
+
+    it('Delete an existing user', (done) => {
+      const user = {
+        username: 'exwan789',
+        firstname: 'Erwan',
+        lastname: 'Celanie'
+      }
+      // Create a user
+      userController.create(user, () => {
+        // Delete existing user
+        userController.delete(user.username, (err, result) => {
+          expect(err).to.be.equal(null)
+          expect(result).to.be.equal(1)
+        })
+        // Checking if is it gone
+        userController.get(user.username, (err, result) => {
+          expect(err).to.not.be.equal(null)
+          expect(result).to.be.equal(null)
+          done()
+        })
+      })
+    })
+
+    it('can not delete a user when it does not exist', (done) => {
+      userController.delete('invalid', (err, result) => {
+        expect(err).to.not.be.equal(null)
+        expect(result).to.be.equal(null)
+        done()
+      })
+
+    })
+
+  })
+
+  describe('Update', ()=>{
+
+    it('Update an existing user', (done) => {
+      const user = {
+        username: 'exwan789',
+        firstname: 'Erwan',
+        lastname: 'Celanie'
+      }
+      // Create a user
+      userController.create(user, () => {
+        // Updating user
+        userController.update(user.username, user, (err, result) => {
+          expect(err).to.be.equal(null)
+          expect(result).to.be.equal("OK")
+        })
+          done()
+        })
+
+      })
+
+      it('can not update a user when it does not exist', (done) => {
+        const user = {
+          username: 'SurvirvorHRG',
+          firstname: 'Erwan',
+          lastname: 'Celanie'
+        }
+        userController.update(user.username,user, (err, result) => {
+          expect(err).to.not.be.equal(null)
+          expect(result).to.be.equal(null)
+          done()
+        })
+      })
+
+    })
 })
