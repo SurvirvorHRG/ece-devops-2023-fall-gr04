@@ -1,0 +1,17 @@
+version: '3'
+services:
+  redis:
+    image: redis
+    volumes:
+      - redis_data:/data
+  web:
+    depends_on:
+      - redis
+    image: exwan789/userapi
+    ports:
+      - "5000:3000"
+    environment:
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+volumes:
+  redis_data:
