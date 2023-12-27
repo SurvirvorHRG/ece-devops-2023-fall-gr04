@@ -1,5 +1,5 @@
 node_modules
-.*
+.eslint*
 !.github
 !.gitignore
 !.eslintignore
