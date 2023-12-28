@@ -23,4 +23,5 @@ The DevOps culture focus on one goal throughout the entire software delivery lif
 ## Contact
 
 - Erwan CELANIE: erwan.celanie@edu.ece.fr
-- Yohan Lascard: 
+- Yohan Lascar:
+yohan.lascar@edu.ece.fr 
