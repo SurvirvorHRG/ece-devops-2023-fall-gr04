@@ -6,7 +6,9 @@ Resources for the ECE 2023 DevOps class SI-04 group 4.
 
 The DevOps culture focus on one goal throughout the entire software delivery lifecycle (not just development and operations): the rapid implementation of stable, high-quality software, from concept to customer or user. The automation of software development, testing and deployment through Continuous Delivery (CD) is a recognized key factor for DevOps. Automation enables faster software implementation and ensures the solutions have the quality, security and stability they need.
 
-## Modules
+## [Project](https://github.com/SurvirvorHRG/ece-devops-2023-fall-gr04/blob/master/project/README.md)
+
+## [Modules](https://github.com/SurvirvorHRG/ece-devops-2023-fall-gr04/tree/master/labs)
 
 - 00.prerequisites
 - 01.devops-introduction
