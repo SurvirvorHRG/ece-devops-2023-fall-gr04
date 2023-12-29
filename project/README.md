@@ -6,21 +6,21 @@ This report documents the significant stages involved in the development and dep
 
 ---
 
-### App Launch WebApp
+### 1. App Launch WebApp
 
 ![image](https://github.com/SurvirvorHRG/ece-devops-2023-fall-gr04/assets/118545694/2afa7427-0ccf-48e0-8816-f287a6f09288)
 ![image](https://github.com/SurvirvorHRG/ece-devops-2023-fall-gr04/assets/118545694/8cc8b48b-adac-4966-8822-7e38c9cc2dbc)
 
 We successfully developed the web application with essential features, leveraging a CRUD API for user management.
 
-### CI/CD Configuration
+### 2. CI/CD Configuration
 
 ![image](https://github.com/SurvirvorHRG/ece-devops-2023-fall-gr04/assets/118545694/8f553620-f612-4c6c-bbef-da111fbafbdf)
 
 A diverse range of tests were conducted to ensure the application's functionality. Additionally, health checks were performed for Vagrant.
 We established a CI/CD pipeline using GitHub Action and Azure, automating our deployment process.
 
-### Use of Vagrant
+### 3. Use of Vagrant/Iac
 
 ![image](https://github.com/SurvirvorHRG/ece-devops-2023-fall-gr04/assets/118545694/51a8a313-8f9b-4d6b-9634-3743297b0f73)
 ![image](https://github.com/SurvirvorHRG/ece-devops-2023-fall-gr04/assets/118545694/a22ad81c-2124-49c0-bc09-3478bbd2fe03)
@@ -29,7 +29,7 @@ We established a CI/CD pipeline using GitHub Action and Azure, automating our de
 
 The installation of Vagrant and Ansible was straightforward. Furthermore, we successfully connected to Redis.
 
-### Docker Usage
+### 4-5. Docker Usage
 
 ![image](https://github.com/SurvirvorHRG/ece-devops-2023-fall-gr04/assets/118545694/4389632b-2cc4-45f1-8296-698a111fe2dd)
 ![image](https://github.com/SurvirvorHRG/ece-devops-2023-fall-gr04/assets/118545694/0c7eb008-85d4-41d9-8f84-de881510fb88)
@@ -37,7 +37,7 @@ The installation of Vagrant and Ansible was straightforward. Furthermore, we suc
 
 We created a Docker image for the application and deployed it to Docker Hub. Docker Compose facilitated linking the application components.
 
-### Kubernetes
+### 6. Kubernetes
 
 Within Kubernetes, we associated the persistent volume with its claim and connected this claim to Redis. We also utilized ConfigMaps to manage the application deployment and environmental variables.
 ### Apply:
@@ -49,4 +49,4 @@ Within Kubernetes, we associated the persistent volume with its claim and connec
 
 At present, the cluster operates seamlessly and maintains correct connections with the browser and Redis.
 
-
+### [7. Make a service mesh using Istio](https://github.com/SurvirvorHRG/ece-devops-2023-fall-gr04/blob/master/istio/README.md)
