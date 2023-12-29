@@ -40,7 +40,7 @@ We created a Docker image for the application and deployed it to Docker Hub. Doc
 ### Kubernetes
 
 Within Kubernetes, we associated the persistent volume with its claim and connected this claim to Redis. We also utilized ConfigMaps to manage the application deployment and environmental variables.
-#Apply:
+##Apply:
 ![image](https://github.com/SurvirvorHRG/ece-devops-2023-fall-gr04/assets/118545694/f61714ce-93aa-4289-b17f-0f1860780958)
 #Get:
 ![image](https://github.com/SurvirvorHRG/ece-devops-2023-fall-gr04/assets/118545694/e80b939f-0984-4030-9eca-bee753341853)
