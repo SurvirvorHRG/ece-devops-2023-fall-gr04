@@ -1,4 +1,4 @@
-# ece-devops-2023-fall
+## ece-devops-2023-fall
 
 Resources for the ECE 2023 DevOps class SI-04 group 4.
 
@@ -23,5 +23,5 @@ The DevOps culture focus on one goal throughout the entire software delivery lif
 ## Contact
 
 - Erwan CELANIE: erwan.celanie@edu.ece.fr
-- Yohan Lascar:
-yohan.lascar@edu.ece.fr 
+- Yohan Lascar: yohan.lascar@edu.ece.fr 
+
